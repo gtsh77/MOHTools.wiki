@@ -488,12 +488,12 @@ println local.a[2]      // prints c
 Vector Examples
 ---------------
 
-Vectors are accessed like arrays in the indices 0, 1, 2.
-A vector could be set like
+Vectors are accessed like arrays in the indices 0, 1, 2.<br/>
+A vector could be set like <br/>
 `local.my_vector = (10 -2 60.1)`
 
-Then this vector could be accessed like:
-`println local.n[2]`<br\>
+Then this vector could be accessed like:<br/>
+`println local.n[2]` <br/>
 which would print 60.1 to the console.
 
 Example
