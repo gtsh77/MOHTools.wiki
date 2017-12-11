@@ -1,5 +1,5 @@
 #### New Mappers
-* [A Guide to MoH Radiant's Interface (Easy)](https://github.com/gtsh77/MOHTools/wiki/A-Guide-to-MoH-Radiant's-Interface-(Easy))
+* [A Guide to MoH Radiant's Interface](https://github.com/gtsh77/MOHTools/wiki/A-Guide-to-MoH-Radiant's-Interface)
 * Basic Lighting
 * Basic Texturing
 * Basic Compiling
