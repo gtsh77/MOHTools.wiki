@@ -156,23 +156,23 @@ The new thread initially is the only thread in its group.
 Predefined object references
 ============================
 
-1) game
+1. `game`<br/>
 Refers to the unique game object which maintains its state across levels. Only primitive values (integers/floats/strings/vectors) will persist across levels.
 
-2) level
+2. `level`<br/>
 Refers to the unique level object which maintains its state for the duration of a level.
 
-3) local
+3. `local`<br/>
 Refers to the thread executing the current command.
 
-4) parm
+4. `parm`<br/>
 Refers to the unique parm object which can be used to pass parameters to new threads.
 Note that any use of this variable could be coded "better" by using parameters in the creation of new threads.
 
-5) self
+5. `self`<br/>
 Refers to the object that the thread is processing for. This object is the same for all threads in a group of threads.
 
-6) group
+6. `group`<br/>
 Refers to the object representing the group of threads the thread executing the current command belongs to.
 
 
@@ -181,22 +181,22 @@ self object
 
 The "self" object has its value set at the creation of a group of threads. The following are some such situations:
 
-1) Automatically started scripts
+1. `Automatically started scripts`<br/>
 self is NULL for level scripts. self is the character for animation scripts.
 
-2) Command: thread label
+2. `Command: thread label`<br/>
 Since the new thread has the same group as the original thread, self in the new thread is equal to self in the original thread.
 
-3) Command: thread filename::label
+3. `Command: thread filename::label`<br/>
 self in the new thread is set equal to self in the original thread.
 
-4) Command: object thread label
+4. `Command: object thread label`<br/>
 self in the new thread is set equal to object.
 
-5) Command: object thread filename::label
+5. `Command: object thread filename::label`<br/>
 self in the new thread is set equal to object.
 
-6) If a thread is initiated in response to an event of an object, then self is set equal to this object.
+6. If a thread is initiated in response to an event of an object, then self is set equal to this object.<br/>
 
 
 switch (selection) statement
@@ -205,6 +205,7 @@ switch (selection) statement
 Standard usage
 --------------
 
+```
 switch (expr)
 {
 label1:
@@ -237,6 +238,7 @@ default:
 	statement
 	break
 }
+```
 
 The expression expr is evaluated and cast to a string. Code execution tranfers to the matching label or to the optional default label if there is no match. The case prefix is required for integers, and optional for strings. The break command makes the switch statement finish.
 
@@ -246,7 +248,7 @@ if (conditional) statement
 
 Standard usage
 --------------
-
+```
 if (expr)
 	statement
 
@@ -274,6 +276,7 @@ else
 	...
 	statement
 }
+```
 
 arithmetic binary operators
 ===========================
@@ -282,7 +285,7 @@ precedence
 ----------
 
 The operators are listed in order of later evaluation to sooner evaluation:
-
+```
 ||
 &&
 |
@@ -292,42 +295,26 @@ The operators are listed in order of later evaluation to sooner evaluation:
 < > <= >=
 + -
 * / %
-
+```
 descriptions
 ------------
 
-||    logical or (outputs 0 or 1)
-
-&&    logical and (outputs 0 or 1)
-
-|     bitwise or (outputs integer)
-
-^     bitwise exclusive or (outputs integer)
-
-&     bitwise and (outputs integer)
-
-==    equality (outputs 0 or 1)
-
-!=    inequality (outputs 0 or 1)
-
-<     less than (outputs 0 or 1)
-
->     gretaer than (outputs 0 or 1)
-
-<=    less than or equal (outputs 0 or 1)
-
->=    greater than or equal (outputs 0 or 1)
-
-+     plus (numeric or string types)
-
--     minus
-
-*     multiply
-
-/     divide
-
-%     modulus (remainder after division by integer)
-
+`||`    logical or (outputs 0 or 1)<br/>
+`&&`   logical and (outputs 0 or 1)<br/>
+`|`     bitwise or (outputs integer)<br/>
+`^`    bitwise exclusive or (outputs integer)<br/>
+`&`     bitwise and (outputs integer)<br/>
+`==`    equality (outputs 0 or 1)<br/>
+`!=`    inequality (outputs 0 or 1)<br/>
+`<`     less than (outputs 0 or 1)<br/>
+`>`     gretaer than (outputs 0 or 1)<br/>
+`<=`    less than or equal (outputs 0 or 1)<br/>
+`>=`    greater than or equal (outputs 0 or 1)<br/>
+`+`     plus (numeric or string types)<br/>
+`-`     minus<br/>
+`*`     multiply<br/>
+`/`     divide<br/>
+`%`     modulus (remainder after division by integer)<br/>
 
 while statement
 ===============
