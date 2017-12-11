@@ -1,6 +1,6 @@
 #### Surfaces
 * [Shaders](https://github.com/gtsh77/MOHTools/wiki/Shaders)
-* Textures
+* [Textures](https://github.com/gtsh77/MOHTools/wiki/Textures)
 #### In-Game script
 * Script commands huddraw
 * Script files
