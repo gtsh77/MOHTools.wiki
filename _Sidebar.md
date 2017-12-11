@@ -2,7 +2,7 @@
 * [Shaders](https://github.com/gtsh77/MOHTools/wiki/Shaders)
 * [Textures](https://github.com/gtsh77/MOHTools/wiki/Textures)
 #### Scripting
-* [Ingame scripting reference](https://github.com/gtsh77/MOHTools/wiki/ingame-scripting-reference)
+* [MOH:AA scripting reference](https://github.com/gtsh77/MOHTools/wiki/MOH:AA-scripting-reference)
 * [HUD scripting reference](https://github.com/gtsh77/MOHTools/wiki/HUD-scripting-reference)
 ### DEV manuals
 * AI tips
