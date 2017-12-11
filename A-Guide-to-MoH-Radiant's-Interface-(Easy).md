@@ -6,8 +6,8 @@ This tutorial will take you through a small tour of MoH Radiant and try to expla
 
 When you open MoH Radiant you should see the following or something similar to either of the 2 images below, on your screen.
 
-[<img src="http://www.mohaaaa.co.uk/mohaa/tutorials/moh_interface/image1.jpg" width="340" height="300" />](http://www.mohaaaa.co.uk/mohaa/tutorials/moh_interface/image1.jpg)
-[<img src="http://www.mohaaaa.co.uk/mohaa/tutorials/moh_interface/image2.jpg" width="340" height="300" />](http://www.mohaaaa.co.uk/mohaa/tutorials/moh_interface/image2.jpg)
+[<img src="http://www.mohaaaa.co.uk/mohaa/tutorials/moh_interface/image1.jpg" width="340" height="255" />](http://www.mohaaaa.co.uk/mohaa/tutorials/moh_interface/image1.jpg)
+[<img src="http://www.mohaaaa.co.uk/mohaa/tutorials/moh_interface/image2.jpg" width="340" height="255" />](http://www.mohaaaa.co.uk/mohaa/tutorials/moh_interface/image2.jpg)
 
 * Layout 1 : There are four "sections" to the MoH Radiant main screen.Part A shows the Z Axis, ie the height. Part B shows a 2d representation of the map (This can be changed using the options). Part C is the 3D view of your map, and Part D is the texture window, where textures are displayed for you to choose.
 
