@@ -321,7 +321,7 @@ while statement
 
 Standard usage
 --------------
-
+```
 while (expr)
 	statement
 
@@ -331,20 +331,21 @@ while (expr)
 	...
 	statement
 }
-
+```
 At the start of a cycle of the loop the expression expr is evaluated and cast to boolean (true or false). While the expression evaluates to true the statement(s) are executed.
 A continue placed inside such a loop will move the code execution point to the end of the current cycle of the loop.
 A break placed inside such a loop will terminate execution of the loop (code execution will continue sfter the loop).
 
 Example
 -------
-
+```
 local.n = 1
 while (local.n <= 10)
 {
 	println local.n
 	local.n++
 }
+```
 
 
 for statement
@@ -352,7 +353,7 @@ for statement
 
 Standard usage
 --------------
-
+```
 for ( statement1 ; expr ; statement2 )
 	statement
 
@@ -362,32 +363,32 @@ for ( statement1 ; expr ; statement2 )
 	...
 	statement
 }
-
+```
 At the start of execution of this entire statement, statement1 is executed. At the start of a cycle of the loop the expression expr is evaluated and cast to boolean (true or false). While the expression evaluates to true the statement(s) are executed. At the end of each cycle of the loop, statement2 is executed.
 A continue placed inside such a loop will move the code execution point to the end of the current cycle of the loop.
 A break placed inside such a loop will terminate execution of the loop (code execution will continue after the loop).
 
 Example
 -------
-
+```
 for (local.n = 1; local.n <= 10; local.n++)
 {
 	println local.n
 	local.n++
 }
-
+```
 Vectors (coordinates)
 =====================
 
 Standard usage
 --------------
 
-( number number number )
+`( number number number )`
 
 Example
 -------
 
-(1.1 23.2 -15.5) is preferable to "1.1 23.2 -15.5" since the latter is a string which would be cast to a vector each time it is interpretted as a vector.
+`(1.1 23.2 -15.5)` is preferable to "1.1 23.2 -15.5" since the latter is a string which would be cast to a vector each time it is interpretted as a vector.
 
 Note
 ----
@@ -401,12 +402,12 @@ The targetname operator $ converts a string to the object with targetname equal 
 
 Examples
 --------
-
+```
 $my_targetname   // object with targetname "my_targetname"
 
 local.t = "my_targetname2"
 $(local.t)     // object with targetname "my_targetname2"
-
+```
 Variables
 =========
 
@@ -414,7 +415,7 @@ Any object in the game can have variables in its variable list.
 
 Examples
 --------
-
+```
 game.a    // variable a for game object
 
 level.b   // variable b for level object
@@ -430,39 +431,39 @@ group.f   // variable f for group object
 $my_targetname.g    // variable g for object with targetname "my_targetname"
 
 self.enemy.health   // for this to make sense self.enemy would be an object and self.enemy.health would be the health variable of this object
-
+```
 
 Arrays
 ======
 
 Standard usage
 --------------
-
+```
 nonident_prim_expr [ expr ]
 
 nonident_prim_expr is a non-identify primitive expression and expr is an arbitrary expression.
 nonident_prim_expr [ expr ] interprets nonident_prim_expr as an array and accesses the element at the position at which expr evaluates to.
 Indexing of arrays can be by integers or strings.
-
+```
 Types of arrays
 ---------------
 
-1) Constant array
+1. `Constant array`<br/>
 Created by expression of the form entry_1::entry_2::entry_3:: ... :: entry_n
 Constant arrays start their indexing at 1.
 Once created a constant array can not be changed but it can be read for its values.
 
-2) Hash table array
+2. `Hash table array`<br/>
 Unitialised entries evaluate to NIL. Any new entry can be set.
 
-3) Targetname array
+3. `Targetname array`<br/>
 Created by the $ targetname operator if more than one entity exists for that targetname.
 For example, $player is an array if more than one player is in the game.
 Targetname arrays start their indexing at 1.
 
 Examples
 --------
-
+```
 println local.n[10]    // prints the element at position 10 of the local.n array
 
 local.n[1][3] = 10     // sets the element at position (1, 3) of the local.n array equal to 10 (Hash table array)
@@ -485,27 +486,28 @@ local.a = (a::b)::c
 println local.a[1][1]   // prints a
 println local.a[1][2]   // prints b
 println local.a[2]      // prints c
-
+```
 
 Vector Examples
 ---------------
 
 Vectors are accessed like arrays in the indices 0, 1, 2.
 A vector could be set like
-local.my_vector = (10 -2 60.1)
+`local.my_vector = (10 -2 60.1)`
 
 Then this vector could be accessed like:
-println local.n[2]
+`println local.n[2]`<br\>
 which would print 60.1 to the console.
 
 Example
 -------
+```
 $player.origin += (5 6 7)    // offset the player's origin by (5 6 7).
-
+```
 
 Make Array Example
 ------------------
-
+```
 local.Path1 = makeArray
 t1 300 10 200
 t2 
@@ -530,16 +532,16 @@ println local.Path1[1][5]
 println local.Path1[14][1]
 println local.Path1[15][1]
 end
-
+```
 results in:
-
+```
 300
 10
 200
 NIL
 t14
 NIL
-
+```
 printed to console.
 
 
