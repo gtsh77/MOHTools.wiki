@@ -1,13 +1,13 @@
-program:
---------
+## Syntax summary
+
+### program:
+
 statement_list
 
-statement_list:
----------------
+### statement_list:
 statement statement ... statement
 
-statement:
-----------
+### statement:
 ```
 identifier event_parameter_list :
 case integer event_parameter_list :
@@ -31,12 +31,10 @@ nonident_prim_expr --
 ;
 ```
 
-compound_statement:
--------------------
+### compound_statement:
 { statement_list }
 
-expr:
------
+### expr:
 ```
 expr && expr
 expr || expr
@@ -57,8 +55,7 @@ expr % expr
 nonident_prim_expr
 func_prim_expr
 ```
-func_prim_expr:
----------------
+### func_prim_expr:
 ```
 identifier event_parameter_list
 nonident_prim_expr identifier event_parameter_list
@@ -68,20 +65,17 @@ nonident_prim_expr identifier event_parameter_list
 identifier :: prim_expr
 nonident_prim_expr :: prim_expr
 ```
-event_parameter_list:
----------------------
+### event_parameter_list:
 ```
 prim_expr prim_expr ... prim_expr
 ```
-prim_expr:
-----------
+### prim_expr:
 ```
 nonident_prim_expr
 identifier_prim
 prim_expr :: prim_expr
 ```
-nonident_prim_expr:
--------------------
+### nonident_prim_expr:
 ```
 $ prim_expr
 nonident_prim_expr . identifier
@@ -104,16 +98,14 @@ group
 NULL
 NIL
 ```
-number:
--------
+### number:
 ```
 float
 integer
 ```
 
 
-Automatically started scripts
-=============================
+## Automatically started scripts
 
 * `maps/mapname.scr`<br/>
     A level script is associated with each map, and is loaded and started at the start of that map (and not for subsequent starts from a saved game). This script is used for triggering all map related dynamic objects such as doors, elevators, AI, etc. maps/mapname.scr corresponds to maps/mapname.bsp. A level script is optional.
@@ -124,15 +116,13 @@ A level precache script is associated with each map, and is loaded and started w
 * `Scripts in the anim directory are executed to carry out animation behavior of AI characters.`<br/>
 Which script is executed is determined by internal AI state or scripts such as global/shoot.scr.
 
-Threads
-=======
+## Threads
 
 A thread executes commands in a script one at a time in order. Multiple threads can exist. The automatically started scripts start execution with a single thread at the start of the file.
 
 All threads belong to a group of threads, denoted "group". The current thread is denoted "local". The group of threads that a thread belongs to will be discussed in the next section.
 
-Methods of creation of threads
-------------------------------
+### Methods of creation of threads
 
 1. `Automatic`<br/>
 The new thread initially is the only thread in its group.
@@ -150,8 +140,7 @@ The new thread initially is the only thread in its group.
 The new thread initially is the only thread in its group.
 
 
-Predefined object references
-============================
+## Predefined object references
 
 1. `game`<br/>
 Refers to the unique game object which maintains its state across levels. Only primitive values (integers/floats/strings/vectors) will persist across levels.
@@ -173,8 +162,7 @@ Refers to the object that the thread is processing for. This object is the same 
 Refers to the object representing the group of threads the thread executing the current command belongs to.
 
 
-self object
-===========
+## self object
 
 The "self" object has its value set at the creation of a group of threads. The following are some such situations:
 
@@ -196,11 +184,9 @@ self in the new thread is set equal to object.
 6. If a thread is initiated in response to an event of an object, then self is set equal to this object.<br/>
 
 
-switch (selection) statement
-============================
+## switch (selection) statement
 
-Standard usage
---------------
+### Standard usage
 
 ```
 switch (expr)
@@ -240,11 +226,9 @@ default:
 The expression expr is evaluated and cast to a string. Code execution tranfers to the matching label or to the optional default label if there is no match. The case prefix is required for integers, and optional for strings. The break command makes the switch statement finish.
 
 
-if (conditional) statement
-==========================
+## if (conditional) statement
 
-Standard usage
---------------
+### Standard usage
 ```
 if (expr)
 	statement
@@ -275,11 +259,9 @@ else
 }
 ```
 
-arithmetic binary operators
-===========================
+## arithmetic binary operators
 
-precedence
-----------
+### precedence
 
 The operators are listed in order of later evaluation to sooner evaluation:
 ```
@@ -293,8 +275,7 @@ The operators are listed in order of later evaluation to sooner evaluation:
 + -
 * / %
 ```
-descriptions
-------------
+### descriptions
 
 `||`    logical or (outputs 0 or 1)<br/>
 `&&`   logical and (outputs 0 or 1)<br/>
@@ -313,11 +294,9 @@ descriptions
 `/`     divide<br/>
 `%`     modulus (remainder after division by integer)<br/>
 
-while statement
-===============
+## while statement
 
-Standard usage
---------------
+### Standard usage
 ```
 while (expr)
 	statement
@@ -333,8 +312,7 @@ At the start of a cycle of the loop the expression expr is evaluated and cast to
 A continue placed inside such a loop will move the code execution point to the end of the current cycle of the loop.
 A break placed inside such a loop will terminate execution of the loop (code execution will continue sfter the loop).
 
-Example
--------
+### Example
 ```
 local.n = 1
 while (local.n <= 10)
@@ -345,11 +323,9 @@ while (local.n <= 10)
 ```
 
 
-for statement
-=============
+## for statement
 
-Standard usage
---------------
+### Standard usage
 ```
 for ( statement1 ; expr ; statement2 )
 	statement
@@ -365,8 +341,7 @@ At the start of execution of this entire statement, statement1 is executed. At t
 A continue placed inside such a loop will move the code execution point to the end of the current cycle of the loop.
 A break placed inside such a loop will terminate execution of the loop (code execution will continue after the loop).
 
-Example
--------
+### Example
 ```
 for (local.n = 1; local.n <= 10; local.n++)
 {
@@ -374,44 +349,36 @@ for (local.n = 1; local.n <= 10; local.n++)
 	local.n++
 }
 ```
-Vectors (coordinates)
-=====================
+## Vectors (coordinates)
 
-Standard usage
---------------
+#### Standard usage
 
 `( number number number )`
 
-Example
--------
+### Example
 
 `(1.1 23.2 -15.5)` is preferable to "1.1 23.2 -15.5" since the latter is a string which would be cast to a vector each time it is interpretted as a vector.
 
-Note
-----
+### Note
 
 Due to a parsing deficiency, vectors like (-1 2 3) should be written ( -1 2 3). That is, a space must be between the "(" and the "-".
 
-Targetname operator $
-=====================
+## Targetname operator $
 
 The targetname operator $ converts a string to the object with targetname equal to that string.
 
-Examples
---------
+### Examples
 ```
 $my_targetname   // object with targetname "my_targetname"
 
 local.t = "my_targetname2"
 $(local.t)     // object with targetname "my_targetname2"
 ```
-Variables
-=========
+## Variables
 
 Any object in the game can have variables in its variable list.
 
-Examples
---------
+### Examples
 ```
 game.a    // variable a for game object
 
@@ -430,11 +397,9 @@ $my_targetname.g    // variable g for object with targetname "my_targetname"
 self.enemy.health   // for this to make sense self.enemy would be an object and self.enemy.health would be the health variable of this object
 ```
 
-Arrays
-======
+## Arrays
 
-Standard usage
---------------
+### Standard usage
 ```
 nonident_prim_expr [ expr ]
 
@@ -442,8 +407,7 @@ nonident_prim_expr is a non-identify primitive expression and expr is an arbitra
 nonident_prim_expr [ expr ] interprets nonident_prim_expr as an array and accesses the element at the position at which expr evaluates to.
 Indexing of arrays can be by integers or strings.
 ```
-Types of arrays
----------------
+### Types of arrays
 
 1. `Constant array`<br/>
 Created by expression of the form entry_1::entry_2::entry_3:: ... :: entry_n
@@ -458,8 +422,7 @@ Created by the $ targetname operator if more than one entity exists for that tar
 For example, $player is an array if more than one player is in the game.
 Targetname arrays start their indexing at 1.
 
-Examples
---------
+### Examples
 ```
 println local.n[10]    // prints the element at position 10 of the local.n array
 
@@ -485,8 +448,7 @@ println local.a[1][2]   // prints b
 println local.a[2]      // prints c
 ```
 
-Vector Examples
----------------
+### Vector Examples
 
 Vectors are accessed like arrays in the indices 0, 1, 2.<br/>
 A vector could be set like <br/>
@@ -496,14 +458,12 @@ Then this vector could be accessed like:<br/>
 `println local.n[2]` <br/>
 which would print 60.1 to the console.
 
-Example
--------
+### Example
 ```
 $player.origin += (5 6 7)    // offset the player's origin by (5 6 7).
 ```
 
-Make Array Example
-------------------
+### Make Array Example
 ```
 local.Path1 = makeArray
 t1 300 10 200
@@ -542,13 +502,11 @@ NIL
 printed to console.
 
 
-Automatic casting
-=================
+## Automatic casting
 
 If a parameter in a statement is required to be of some type, then an automatic cast will be attempted.
 
-Accessing characters of a string
-================================
+## Accessing characters of a string
 
 Characters of a string are accessed by the [] array operator. Indexing starts at 0.
 For example, "abc"[2] evaluates to the string "c".
