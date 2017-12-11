@@ -1,6 +1,3 @@
-Syntax Summary
-==============
-
 program:
 --------
 statement_list
