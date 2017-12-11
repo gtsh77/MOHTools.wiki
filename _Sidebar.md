@@ -1,3 +1,19 @@
+### DEV docs
+#### Surfaces
+* Shaders
+* Textures
+#### In-Game script
+* Script commands huddraw
+* Script files
+### Manuals
+* AI tips
+* Game objects
+* MOH Radiant features
+* MOH Terrain editing
+* Simple room
+
+
+### Tutorials
 #### New Mappers
 * [A Guide to MoH Radiant's Interface](https://github.com/gtsh77/MOHTools/wiki/A-Guide-to-MoH-Radiant's-Interface)
 * Basic Lighting
