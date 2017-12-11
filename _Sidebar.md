@@ -1,4 +1,4 @@
-#### New Mappers (MOH:AA)
+#### New Mappers
 * [A Guide to MoH Radiant's Interface (Easy)](https://github.com/gtsh77/MOHTools/wiki/A-Guide-to-MoH-Radiant's-Interface-(Easy))
 * Basic Lighting
 * Basic Texturing
