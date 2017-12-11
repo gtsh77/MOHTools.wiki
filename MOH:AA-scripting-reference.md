@@ -508,6 +508,6 @@ If a parameter in a statement is required to be of some type, then an automatic 
 
 ## Accessing characters of a string
 
-Characters of a string are accessed by the [] array operator. Indexing starts at 0.
-For example, "abc"[2] evaluates to the string "c".
+Characters of a string are accessed by the `[]` array operator. Indexing starts at 0.
+For example, `"abc"[2]` evaluates to the string `"c"`.
 There is no character type, so characters are just strings of length 1.
