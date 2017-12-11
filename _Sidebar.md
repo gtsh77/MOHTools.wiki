@@ -10,6 +10,8 @@
 * MOH Radiant features
 * MOH Terrain editing
 * Simple room
+### ETC
+* [Q3 .map structure](https://github.com/gtsh77/MOHTools/wiki/Q3-.map-structure)
 
 #### New Mappers
 * [A Guide to MoH Radiant's Interface](https://github.com/gtsh77/MOHTools/wiki/A-Guide-to-MoH-Radiant's-Interface)
