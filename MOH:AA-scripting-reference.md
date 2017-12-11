@@ -5,7 +5,7 @@
 statement_list
 
 ### statement_list:
-statement statement ... statement
+`statement statement ... statement`
 
 ### statement:
 ```
@@ -32,7 +32,7 @@ nonident_prim_expr --
 ```
 
 ### compound_statement:
-{ statement_list }
+`{ statement_list }`
 
 ### expr:
 ```
