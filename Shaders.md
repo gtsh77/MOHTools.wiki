@@ -1,13 +1,13 @@
 ### In Game Surface Types
 
-    Note: The in game surface types are not the same as the search keywords material types.
+>Note: The in game surface types are not the same as the search keywords material types.
 
 The surface type for a shader is specified via a "surfaceparm type" line, where type is the surface type to use.
 
 Example:
 	surfaceparm wood
 	
-    Note that only one surface type can be used at a time, and so only one should be specified in a shader.
+>Note that only one surface type can be used at a time, and so only one should be specified in a shader.
 
 Here's a list of each of the surface types that can be specified:<br/><br/>
 	`wood`	- wooden surface<br/>
