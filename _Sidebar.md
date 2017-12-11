@@ -2,7 +2,7 @@
 * [Shaders](https://github.com/gtsh77/MOHTools/wiki/Shaders)
 * [Textures](https://github.com/gtsh77/MOHTools/wiki/Textures)
 #### In-Game script
-* Script commands huddraw
+* [Script commands huddraw](https://github.com/gtsh77/MOHTools/wiki/Script-commands-huddraw)
 * Script files
 ### Manuals
 * AI tips
