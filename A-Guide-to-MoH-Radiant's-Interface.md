@@ -73,3 +73,24 @@ This is the "camera" (see below). The two lines are its field of view. I.e every
 [<img src="https://user-images.githubusercontent.com/8376353/33838797-9d237cd6-dea1-11e7-98d1-13ba7f44ae17.jpg" width="640" height="480" />](https://user-images.githubusercontent.com/8376353/33838797-9d237cd6-dea1-11e7-98d1-13ba7f44ae17.jpg)
 
 To zoom in and out on your 2d view you can use your mouse's scroll wheel or use Insert and Delete. To move around the 2d view rightclick and hold and move your mouse in the required direction. Moving your mouse towards you will move the map up and vice versa. Moving your mouse right will move your map left and vice versa.
+
+#### The Menus
+
+There are 14 pull down menus in MoH Radiant. It would take more than a few pages to cover them in detail, but thankfully most are selfexplainatory, so i'll just mention them briefly.
+
+`File` Allows you to save / load your maps. You can also save / load prefabs.<br/>
+`Edit` You can find brushes / entites with this list. Also gives you access to the preferences scrren.<br/>
+`View` Lists all the different view possibilities.<br/>
+`Selection` Gives you all the various brush selection options.<br/>
+`BSP` Ignore this.<br/>
+`Grid` All the various grid size options.<br/>
+`Textures` Lists all the texture groups, and some texture options.<br/>
+`Misc` Allows you to set different colours within MoH Radiant.<br/>
+`Region` Ignore this.<br/>
+`Brush` You can create many sided brushes easily with this menu, along with a few special shapes.<br/>
+`Curve` Allows you to create cylinders, patch meshes and "bendable" brushes.<br/>
+`LoD Terrain` A list of all the LoD Terrain options available.<br/>
+`Plugins` Gives you any plugin options you have.<br/>
+`Help` Gives you a list of all the keyboard shortcuts available.<br/>
+
+Well thats all the basics you should need for just now. You will pick up more as you go through the tutorials or just while you map.
