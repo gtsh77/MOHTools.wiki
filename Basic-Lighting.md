@@ -12,8 +12,8 @@ At the moment the light is white and has a radius of 300 units. Lets change the 
 
 1. With the light still selected (red border) press `k`. This brings up the colour chooser. Simply select the colour you want.
 
-    [<img src="https://user-images.githubusercontent.com/8376353/33937932-71c651d2-e016-11e7-9c81-95346e8086a7.jpg" width="335" height="255" />](https://user-images.githubusercontent.com/8376353/33937932-71c651d2-e016-11e7-9c81-95346e8086a7.jpg)
-    [<img src="https://user-images.githubusercontent.com/8376353/33937933-71e24932-e016-11e7-9415-9b93451d3431.jpg" width="335" height="255" />](https://user-images.githubusercontent.com/8376353/33937933-71e24932-e016-11e7-9415-9b93451d3431.jpg)
+    [<img src="https://user-images.githubusercontent.com/8376353/33937932-71c651d2-e016-11e7-9c81-95346e8086a7.jpg" width="330" height="255" />](https://user-images.githubusercontent.com/8376353/33937932-71c651d2-e016-11e7-9c81-95346e8086a7.jpg)
+    [<img src="https://user-images.githubusercontent.com/8376353/33937933-71e24932-e016-11e7-9415-9b93451d3431.jpg" width="330" height="255" />](https://user-images.githubusercontent.com/8376353/33937933-71e24932-e016-11e7-9415-9b93451d3431.jpg)
 
 2. With the light selected press `n`. This brings up the entities properties. Find the key and value entry boxes. In the key box type _color. In the value box type the RGB number for the colour you want ie : `0.0 0.0 1.0` is blue, `1.0 0.0 0.0` is red and so on. Hit return and the light should turn to that colour.
 
