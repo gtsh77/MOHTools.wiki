@@ -14,7 +14,7 @@
 * [Q3 .map structure](https://github.com/gtsh77/MOHTools/wiki/Q3-.map-structure)
 
 #### New Mappers
-* [A Guide to MoH Radiant's Interface](https://github.com/gtsh77/MOHTools/wiki/A-Guide-to-MoH-Radiant's-Interface)
+* [A Guide to MoH Radiant's Interface](https://github.com/gtsh77/MOHTools/wiki/A-Guide-to-MoH-Radiant's-Interface-(MOH:AA))
 * [Basic Lighting](https://github.com/gtsh77/MOHTools/wiki/Basic-Lighting-(MOH:AA))
 * Basic Texturing
 * Basic Compiling
