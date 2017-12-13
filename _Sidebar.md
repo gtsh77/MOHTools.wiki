@@ -18,7 +18,7 @@
 * [Basic Lighting](https://github.com/gtsh77/MOHTools/wiki/Basic-Lighting-(MOH:AA))
 * [Basic Texturing](https://github.com/gtsh77/MOHTools/wiki/Basic-Texturing-(MOH:AA))
 * [Basic Compiling](https://github.com/gtsh77/MOHTools/wiki/Basic-Compiling-(MOH:AA))
-* First room
+* [First room](https://github.com/gtsh77/MOHTools/wiki/First-Room-(MOH:AA))
 * Ladders
 
 #### General
