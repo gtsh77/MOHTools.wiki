@@ -17,7 +17,7 @@
 * [A Guide to MoH Radiant's Interface](https://github.com/gtsh77/MOHTools/wiki/A-Guide-to-MoH-Radiant's-Interface-(MOH:AA))
 * [Basic Lighting](https://github.com/gtsh77/MOHTools/wiki/Basic-Lighting-(MOH:AA))
 * [Basic Texturing](https://github.com/gtsh77/MOHTools/wiki/Basic-Texturing-(MOH:AA))
-* Basic Compiling
+* [Basic Compiling](https://github.com/gtsh77/MOHTools/wiki/Basic-Compiling-(MOH:AA))
 * First room
 * Ladders
 
