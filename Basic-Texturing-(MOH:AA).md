@@ -22,13 +22,13 @@ Ok, click on algiers in the texture menu. In the texture window / box, after a s
 
 [<img src="https://user-images.githubusercontent.com/8376353/33938389-6598fd40-e018-11e7-81ba-8102bf0968c5.jpg" width="640" height="480" />](https://user-images.githubusercontent.com/8376353/33938389-6598fd40-e018-11e7-81ba-8102bf0968c5.jpg)
 
-With your brush selected (shift + left mouse button), simply choose a texture (I've chosen the first one - afrik_wall1a) and click on it. Voila. Your brush should now be textured with the afrik_wall1a texture as in the picture below:
+With your brush selected (`shift + left mouse` button), simply choose a texture (I've chosen the first one - `afrik_wall1a`) and click on it. Voila. Your brush should now be textured with the afrik_wall1a texture as in the picture below:
 
 [<img src="https://user-images.githubusercontent.com/8376353/33938390-65b6f840-e018-11e7-94f2-10e51a57afd0.jpg" width="640" height="480" />](https://user-images.githubusercontent.com/8376353/33938390-65b6f840-e018-11e7-94f2-10e51a57afd0.jpg)
 
-You should notice that sll 6 sides of your brush have been textured with the same texture. This is normally not what you want. Deselect your brush (hit escape). Now I'm going to show you how to texture 1 side of your brush. Its important that you understand how to do this in conjunction with caulking.
+You should notice that sll 6 sides of your brush have been textured with the same texture. This is normally not what you want. Deselect your brush (hit `escape`). Now I'm going to show you how to texture 1 side of your brush. Its important that you understand how to do this in conjunction with caulking.
 
-To select a single side or `face` of a brush, simply hold down Ctrl and Shift, then left click on the face that you want textured. You should see that individual face selected in red rather than the entire brush. The texturing process is then the same. Select the next texture in the list (`afrik_wall1b`). The picture below shows the desired results.
+To select a single side or `face` of a brush, simply hold down `Ctrl and Shift`, then `left click` on the face that you want textured. You should see that individual face selected in red rather than the entire brush. The texturing process is then the same. Select the next texture in the list (`afrik_wall1b`). The picture below shows the desired results.
 
 [<img src="https://user-images.githubusercontent.com/8376353/33938391-65d309f4-e018-11e7-8c48-cbee8166c799.jpg" width="640" height="480" />](https://user-images.githubusercontent.com/8376353/33938391-65d309f4-e018-11e7-8c48-cbee8166c799.jpg)
 
