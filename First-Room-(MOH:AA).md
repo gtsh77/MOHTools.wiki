@@ -31,4 +31,12 @@ Now go to the texture menu and select Algiers. Just select the first texture tha
 
 [<img src="https://user-images.githubusercontent.com/8376353/33938982-704b7112-e01a-11e7-976a-536d1f0d5e66.jpg" width="640" height="480" />](https://user-images.githubusercontent.com/8376353/33938982-704b7112-e01a-11e7-976a-536d1f0d5e66.jpg)
 
-Just move the camera outside the room and check that u have done this properly. If you have you will see that the outside faces are still textured with the caulk texture.Now to adding a light.Move the 3D view back to the inside of the room. Right click on the main window, and select light and a light entity appears. Move it down so that it is inside the room. Voila one light (you can learn a little more about lights in the light tutorial.)
+Just move the camera outside the room and check that u have done this properly. If you have you will see that the outside faces are still textured with the caulk texture.Now to adding a light.Move the 3D view back to the inside of the room. Right click on the main window, and select light and a light entity appears. Move it down so that it is inside the room. Voila one light (you can learn a little more about lights in the [light tutorial](https://github.com/gtsh77/MOHTools/wiki/Basic-Lighting-(MOH:AA))).
+
+[<img src="https://user-images.githubusercontent.com/8376353/33938983-7086094e-e01a-11e7-8d8c-5e087ccb2488.jpg" width="640" height="480" />](https://user-images.githubusercontent.com/8376353/33938983-7086094e-e01a-11e7-8d8c-5e087ccb2488.jpg)
+
+Now we have to add a player start.The player start is where the player will first appear in your map. For multiplayer games you have to add different starts, but thats for a different tutorial. Hit escape to deselect everything. Right click on the main 2D view. Select info->player->start. You will see the infoplayerstart entity appear. Move it down so that its nearly touching the floor.
+
+[<img src="https://user-images.githubusercontent.com/8376353/33938984-70a616ee-e01a-11e7-9bdc-484c2d28ee7a.jpg" width="640" height="480" />](https://user-images.githubusercontent.com/8376353/33938984-70a616ee-e01a-11e7-9bdc-484c2d28ee7a.jpg)
+
+You will see that there is an arrow inside the infoplayerstart entity. This shows the direction that the player will be facing when the map starts. There you have it. You have finished creating your first room. Save your map and head on to the [compiling tutorial](https://github.com/gtsh77/MOHTools/wiki/Basic-Compiling-(MOH:AA)).
