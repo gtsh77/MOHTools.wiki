@@ -15,7 +15,7 @@
 
 #### New Mappers
 * [A Guide to MoH Radiant's Interface](https://github.com/gtsh77/MOHTools/wiki/A-Guide-to-MoH-Radiant's-Interface)
-* [Basic Lighting](https://github.com/gtsh77/MOHTools/wiki/Basic-Lighting-(MOH:AA-MAPPING))
+* [Basic Lighting](https://github.com/gtsh77/MOHTools/wiki/Basic-Lighting-(MOH:AA))
 * Basic Texturing
 * Basic Compiling
 * First room
