@@ -11,11 +11,11 @@ In basic terms CALK tells the compiler that it can ignore this when drawing the 
 
 We are not going to hollow out a box as most tutorials suggest - yes its quick and easy, but it's a bad habit to get into. Also the official tutorial states that "In creating buildings and such you’ll never use the hollow tool because the hollow tool doesn’t layout the brushes properly."So we're going to create our floor now.
 
-In the main section, Left click and drag a square - make it 256 units by 256 units. You will see in the "height" section that your new bruch is 8 units high.Thats fine just now. Move it below the 0 indicator on the grid. You can do this by left clicking in the center of the box, and dragging it down. The red border indicates that the current brush hsa been selected. When you've finished the square, hit escape to deselect the brush.
+In the main section, `Left click and drag` a square - make it `256 units by 256 units`. You will see in the "height" section that your new brush is 8 units high. Thats fine just now. Move it below the `0 indicator` on the grid. You can do this by left clicking in the center of the box, and dragging it down. The red border indicates that the current brush hsa been selected. When you've finished the square, hit `escape` to deselect the brush.
 
 [<img src="https://user-images.githubusercontent.com/8376353/33938978-6fcfe81c-e01a-11e7-9fa7-21947ff1ab98.jpg" width="640" height="480" />](https://user-images.githubusercontent.com/8376353/33938978-6fcfe81c-e01a-11e7-9fa7-21947ff1ab98.jpg)
 
-We now need to create some walls. So drag a wall next to our floor as shown in the image below, make it 32 units wide. You'll notice that in the "height" view the brush has the same height as the last brush you placed. Because we want high walls we need to change the height. Move the wall brush up 1 square. Now to raise the height (making sure the brush is still selected) left click just above the brush and drag it up. We want the height to be 256.
+We now need to create some walls. So drag a wall next to our floor as shown in the image below, make it `32 units` wide. You'll notice that in the "height" view the brush has the same height as the last brush you placed. Because we want high walls we need to change the height. Move the wall brush up 1 square. Now to raise the height (making sure the brush is still selected) left click just above the brush and drag it up. We want the height to be `256`.
 
 [<img src="https://user-images.githubusercontent.com/8376353/33938979-6feba264-e01a-11e7-8e49-9d56586a6fd7.jpg" width="640" height="480" />](https://user-images.githubusercontent.com/8376353/33938979-6feba264-e01a-11e7-8e49-9d56586a6fd7.jpg)
 
@@ -35,7 +35,7 @@ Just move the camera outside the room and check that u have done this properly. 
 
 [<img src="https://user-images.githubusercontent.com/8376353/33938983-7086094e-e01a-11e7-8d8c-5e087ccb2488.jpg" width="640" height="480" />](https://user-images.githubusercontent.com/8376353/33938983-7086094e-e01a-11e7-8d8c-5e087ccb2488.jpg)
 
-Now we have to add a player start.The player start is where the player will first appear in your map. For multiplayer games you have to add different starts, but thats for a different tutorial. Hit escape to deselect everything. Right click on the main 2D view. Select info->player->start. You will see the infoplayerstart entity appear. Move it down so that its nearly touching the floor.
+Now we have to add a player start.The player start is where the player will first appear in your map. For multiplayer games you have to add different starts, but thats for a different tutorial. Hit escape to deselect everything. Right click on the main 2D view. Select `info->player->start`. You will see the `infoplayerstart` entity appear. Move it down so that its nearly touching the floor.
 
 [<img src="https://user-images.githubusercontent.com/8376353/33938984-70a616ee-e01a-11e7-9bdc-484c2d28ee7a.jpg" width="640" height="480" />](https://user-images.githubusercontent.com/8376353/33938984-70a616ee-e01a-11e7-9bdc-484c2d28ee7a.jpg)
 
