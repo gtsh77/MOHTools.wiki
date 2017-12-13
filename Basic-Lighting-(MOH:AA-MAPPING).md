@@ -18,3 +18,9 @@ At the moment the light is white and has a radius of 300 units. Lets change the 
 2. With the light selected press `n`. This brings up the entities properties. Find the key and value entry boxes. In the key box type _color. In the value box type the RGB number for the colour you want ie : `0.0 0.0 1.0` is blue, `1.0 0.0 0.0` is red and so on. Hit return and the light should turn to that colour.
 
     [<img src="https://user-images.githubusercontent.com/8376353/33937934-72014bfc-e016-11e7-83d8-be218bb0a84a.jpg" width="640" height="480" />](https://user-images.githubusercontent.com/8376353/33937934-72014bfc-e016-11e7-83d8-be218bb0a84a.jpg)
+
+Changing the radius of the light is done in the same way. With the entity properties box still open, type light in the key box, and a number under the value. The number is the "range" of the light. Place an infoplayerstart into your map, save, compile and then enjoy.
+
+[<img src="https://user-images.githubusercontent.com/8376353/33937935-722390fe-e016-11e7-92a3-7fc6005db83c.jpg" width="640" height="480" />](https://user-images.githubusercontent.com/8376353/33937935-722390fe-e016-11e7-92a3-7fc6005db83c.jpg)
+
+Tip on good mapping practise : Always have a "source" for a light. i.e a lamp or light model. It makes the map look far more professional.
